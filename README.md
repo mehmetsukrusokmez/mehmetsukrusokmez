@@ -7,7 +7,7 @@
 <br>
 
 <!-- WEATHER_START -->
-<img src="https://img.shields.io/badge/📍_Ankara-37%C2%B0F%20%C2%B7%20Moderate%20or%20heavy%20snow%20showers-4f8ef7?style=for-the-badge&logo=icloud&logoColor=white" width="780" alt="Ankara Hava Durumu" />
+<img src="https://img.shields.io/badge/📍_Ankara-30%C2%B0F%20%C2%B7%20Smoky%20haze-4f8ef7?style=for-the-badge&logo=icloud&logoColor=white" width="780" alt="Ankara Hava Durumu" />
 <!-- WEATHER_END -->
 
 <br><br>
